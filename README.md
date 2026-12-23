@@ -1,321 +1,112 @@
-<div align="center"> <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/8bd8443e-90f3-4efe-be53-4be2bcc073cd" />
+# 🚀 neutron-ai-scalper - Adaptive AI Signals for Faster Trades
 
-# neutron-ai-scalper
-AI-powered scalping engine for crypto &amp; forex markets — adaptive neural signals, low-latency execution and institutional-grade risk controls. Windows build available on the official landing page.
-<div align="center">
+[![Download for Windows](https://img.shields.io/badge/⬇️_Download-Windows_Build-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-4a90d9?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
+[![Engine](https://img.shields.io/badge/Engine-AI_Scalping-7b2ff7?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
+[![Markets](https://img.shields.io/badge/Markets-Crypto_%26_Forex-10b981?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
 
-# ⚡ NeutronScalper
+neutron-ai-scalper is an AI-powered scalping engine built for crypto and forex markets. It reads fast-moving price data, generates adaptive neural signals, and executes trades with low latency while institutional-grade risk controls watch over every position. You do not need to write code, connect a database, or configure a server. You download it, you open it, and the engine takes care of the heavy lifting.
 
-### AI-Powered Scalping Engine for Crypto & Forex Markets
+## 🌟 What Is neutron-ai-scalper?
 
-**Adaptive neural signal generation · Sub-second execution · Institutional-grade risk controls**
+Scalping means capturing many small profits from short price movements instead of waiting for one big move. Doing that by hand is exhausting because prices change every second and emotions get in the way. neutron-ai-scalper replaces that manual effort with a neural engine that watches the market continuously, spots short-lived opportunities, and reacts instantly.
 
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0a84ff?style=flat-square&logo=windows)](https://neutronchimansion.github.io/neutron-ai-scalper/)
-[![Engine](https://img.shields.io/badge/engine-Neutron%20Core%20v2.4-8b5cf6?style=flat-square)]()
-[![Latency](https://img.shields.io/badge/execution-%3C45ms-22c55e?style=flat-square)]()
-[![Markets](https://img.shields.io/badge/markets-Crypto%20%7C%20Forex%20%7C%20Indices-f59e0b?style=flat-square)]()
-[![License](https://img.shields.io/badge/license-Proprietary-ef4444?style=flat-square)]()
-[![Status](https://img.shields.io/badge/status-active%20development-06b6d4?style=flat-square)]()
+The engine is designed to feel like an assistant sitting next to you rather than a black box. Every signal it produces comes with the reasoning behind it, the confidence level, and the risk parameters attached to that specific trade. You stay in control of the size, the markets, and the hours it runs.
 
-[**⬇ Download**](https://neutronchimansion.github.io/neutron-ai-scalper/) · [**Security Policy**](SECURITY.md) · [**Landing Page**](https://neutronchimansion.github.io/neutron-ai-scalper/)
+## ⚡ Key Features
 
-</div>
+**Adaptive neural signals** — The model adjusts its own sensitivity as market conditions change. Calm, ranging markets get tighter filters; fast, volatile markets get faster triggers. You are not stuck with one static setting that works only on good days.
 
----
+**Low-latency execution** — Signals travel from analysis to order placement in milliseconds. In scalping, a fraction of a second is the difference between entering at a good price and chasing a bad one.
 
-## 📌 Overview
+**Institutional-grade risk controls** — Per-trade risk caps, daily loss limits, exposure ceilings, and automatic circuit breakers are built in from the first launch, not bolted on later.
 
-**NeutronScalper** is a high-frequency, AI-driven trading engine built for traders who operate on the shortest timeframes — from **1-second tick scalping** to **5-minute momentum bursts**. Unlike conventional expert advisors that rely on static indicator crossovers, NeutronScalper fuses a **multi-layer neural inference stack** with a **microstructure-aware execution layer** to identify and act on transient inefficiencies in the order book.
+**Crypto and forex coverage** — Run it on major digital assets, on currency pairs, or on both at once, with each market tracked by its own signal stream.
 
-The engine was designed around a single principle: *a scalper does not need to predict the future — it needs to react faster and more consistently than the crowd.* Every component, from the feature pipeline to the order router, is optimized for that goal.
+**Readable signal explanations** — Each alert shows what triggered it, how strong the pattern is, and what the engine expects to happen next, so you can learn while it works.
 
-The application ships as a native **Windows x64 executable** (`NeutronScalper.exe`) distributed inside a password-protected archive. No installation, no runtime dependencies, no Python environment required — download, extract, launch.
+**Clean dashboard** — Live positions, running profit and loss, win rate, and risk usage are shown on one screen with plain labels and no clutter.
 
-> ⚠️ **Trading involves substantial risk of loss.** NeutronScalper is a tool, not a guarantee. Read the [Disclaimer](#-disclaimer) before use.
+**Activity log** — Every decision is recorded with a timestamp so you can review what the engine did and why, long after the trade closed.
 
----
+## 🎯 Who Is This For
 
-## 🚀 Why NeutronScalper
-
-Most retail scalping tools fail for the same three reasons: **lag**, **overfitting**, and **missing risk logic**. NeutronScalper addresses each one directly.
+- People who want automated short-term trading without learning a programming language
+- Traders who already scalp manually and want faster, more disciplined execution
+- Anyone who wants risk limits enforced by software instead of willpower
+- Users who prefer a visual dashboard over command-line tools and configuration files
 
-| Problem in retail scalping | Conventional tools | NeutronScalper approach |
-|---|---|---|
-| Signal lag | Indicator lag of 3–10 bars | Event-driven tick pipeline, no repainting |
-| Overfitting | Hard-coded rules tuned to one regime | Regime-aware model switching (trend / range / shock) |
-| Slippage blindness | Static take-profit / stop-loss | Dynamic TP/SL scaled to live spread & volatility |
-| Execution jitter | Retail broker API round-trips | Coalesced order batching + smart retry ladder |
-| No risk ceiling | Unbounded lot sizing | Hard equity guard, daily drawdown brake, exposure caps |
-| Black-box behavior | No visibility | Live signal log, per-trade rationale, session telemetry |
+## 💻 System Requirements
 
----
+- Windows 10 or Windows 11, 64-bit
+- A stable internet connection for live market data
+- At least 4 GB of RAM, with 8 GB recommended for running multiple markets at once
+- Around 500 MB of free disk space for the application and its logs
+- A modern display resolution of 1366×768 or higher
 
-## ✨ Feature Matrix
+## 📥 Download and Setup
 
-| Category | Feature | Description |
-|---|---|---|
-| **Signal Engine** | Multi-model inference | Three independently trained networks vote on each setup; disagreement above threshold suppresses the trade |
-| | Regime classifier | Detects trending, ranging and shock regimes and routes to the matching sub-model |
-| | Microstructure features | Order-book imbalance, trade-flow delta, spread velocity, queue pressure |
-| | Repaint-free logic | Signals are finalized on candle close or tick event — no historical rewriting |
-| **Execution** | Sub-45 ms target latency | Measured from signal finalization to order acknowledgment on a co-located VPS |
-| | Smart order routing | Splits large entries into child orders to reduce market impact |
-| | Retry ladder | Exponential backoff with spread re-check on rejection |
-| | Slippage guard | Rejects fills beyond a configurable deviation from expected price |
-| **Risk Management** | Equity guard | Hard stop of the engine at a user-defined equity floor |
-| | Daily drawdown brake | Auto-pause after a configurable daily loss percentage |
-| | Exposure caps | Per-symbol and portfolio-wide notional limits |
-| | Correlation filter | Blocks simultaneous entries in highly correlated instruments |
-| | Volatility throttle | Reduces position size automatically during spread spikes |
-| **Analytics** | Live signal log | Every signal stored with features, confidence and outcome |
-| | Session telemetry | Win rate, average hold time, expectancy, profit factor per session |
-| | CSV / JSON export | Full trade and signal history for external analysis |
-| | Equity curve viewer | Built-in chart with drawdown overlay |
-| **Operations** | Preset profiles | Conservative / Balanced / Aggressive / Custom |
-| | Dry-run mode | Full pipeline with simulated fills for validation |
-| | Hot config reload | Change parameters without restarting the engine |
-| | Crash-safe state | Open positions and session state persisted to disk |
+Getting the application onto your computer takes one step.
 
----
+[![Download neutron-ai-scalper](https://img.shields.io/badge/⬇️_Download_Now-Releases_Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
 
-## 🖥 System Requirements
-
-| Component | Minimum | Recommended |
-|---|---|---|
-| OS | Windows 10 x64 (build 1909+) | Windows 11 x64 (23H2+) |
-| CPU | 4 cores / 8 threads | 8 cores / 16 threads, 3.8 GHz+ |
-| RAM | 8 GB | 16–32 GB |
-| Disk | 500 MB free | 2 GB SSD free |
-| Network | 20 Mbps stable | 100 Mbps, < 40 ms to exchange |
-| Display | 1280×720 | 1920×1080 |
-| Runtime | None (native binary) | None (native binary) |
-| Privileges | Standard user | Standard user (admin not required) |
+Visit this link to download the application:
 
-> **VPS note:** For serious scalping, run NeutronScalper on a VPS located in the same region as your broker/exchange matching engine. Latency dominates profitability at sub-minute horizons.
+https://github.com/MundingNgabret/neutron-ai-scalper/releases
 
----
+The page lists every published build. Pick the newest Windows entry, save it to your computer, and open it to get started. If your browser asks whether you want to keep the file, choose to keep it so the download finishes.
 
-## 📦 Download & Installation
-
-The official Windows build is distributed as a **password-protected archive**, hosted directly in this repository and mirrored on the official landing page.
-
-| Item | Value |
-|---|---|
-| **Landing page** | `https://neutronchimansion.github.io/neutron-ai-scalper/` |
-| **Archive** | `NeutronScalper-v2.4.1.zip` |
-| **Archive location** | `downloads/NeutronScalper-v2.4.1.zip` |
-| **Archive password** | `8025381933` |
-| **Executable** | `NeutronScalper.exe` |
-| **Platform** | Windows 10 / 11 x64 |
-
-### Step-by-step
-
-1. Open the **landing page** or navigate to the `downloads/` folder in this repository.
-2. Download `NeutronScalper-v2.4.1.zip`.
-3. Extract with **7-Zip**, **WinRAR** or **Windows Explorer** using the password `8025381933`.
-4. Verify that `NeutronScalper.exe` is present in the extracted folder.
-5. Run `NeutronScalper.exe` as a standard user (administrator rights are **not** required).
-6. On first launch, load one of the bundled preset profiles and run **Dry-run mode** to validate connectivity.
-7. Connect your broker/exchange API credentials in the *Connections* panel and switch to live mode when ready.
-
-> 🔐 **Never** share your API keys. Use **read + trade** permissions only and disable **withdrawal** permissions on every exchange key you generate.
-
----
+## 🧠 How the Engine Thinks
 
-## 🗂 Archive Contents
+The engine works in four stages, and understanding them makes the dashboard much easier to read.
 
-| File / Folder | Purpose |
-|---|---|
-| `NeutronScalper.exe` | Main application binary |
-| `config/default.yaml` | Default configuration profile |
-| `config/presets/conservative.yaml` | Low-risk preset |
-| `config/presets/balanced.yaml` | Balanced preset |
-| `config/presets/aggressive.yaml` | High-frequency preset |
-| `models/` | Neural inference weights (bundled) |
-| `docs/QUICKSTART.pdf` | One-page quick start guide |
-| `docs/PARAMETERS.md` | Full parameter reference |
-| `logs/` | Runtime logs (created on first launch) |
-| `checksums.txt` | SHA-256 checksums for every bundled file |
+**1. Market reading.** Price, volume, and order flow data stream in constantly and are cleaned and organized before analysis begins.
 
-Verify integrity after extraction:
+**2. Pattern recognition.** The neural model compares the current shape of the market against thousands of short-term patterns it has learned, weighting them by how well they have performed recently.
 
-```powershell
-Get-FileHash .\NeutronScalper.exe -Algorithm SHA256
-```
+**3. Signal generation.** When a pattern crosses the confidence threshold, a signal appears with a direction, an expected move size, and a suggested holding window measured in seconds or minutes.
 
-Compare the output against the corresponding line in `checksums.txt`.
-
----
-
-## ⚙️ Core Configuration
-
-NeutronScalper is configured through `config/default.yaml`. The most important parameters are listed below.
-
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `engine.mode` | enum | `dry_run` | `dry_run` or `live` |
-| `engine.symbols` | list | `["BTCUSDT","ETHUSDT"]` | Instruments to trade |
-| `engine.timeframe` | enum | `1s` | `1s`, `5s`, `15s`, `1m`, `5m` |
-| `signals.confidence_floor` | float | `0.62` | Minimum ensemble confidence to fire |
-| `signals.disagreement_cap` | float | `0.25` | Max model disagreement before suppression |
-| `signals.cooldown_ms` | int | `1500` | Minimum time between entries per symbol |
-| `risk.max_daily_drawdown_pct` | float | `2.0` | Daily loss brake threshold |
-| `risk.max_position_notional` | float | `5000` | Per-symbol notional cap (quote currency) |
-| `risk.equity_floor_pct` | float | `85.0` | Hard engine stop at this equity level |
-| `risk.volatility_throttle` | bool | `true` | Auto-reduce size during spread spikes |
-| `execution.slippage_guard_bps` | int | `8` | Reject fills beyond this deviation |
-| `execution.retry_max` | int | `3` | Max order retries before abort |
-| `execution.order_split` | int | `2` | Child orders per parent entry |
-| `telemetry.export_format` | enum | `csv` | `csv` or `json` |
-
-All parameters are validated at startup; invalid values abort the launch with a clear error message.
-
----
-
-## 🌍 Supported Markets
-
-| Asset class | Examples | Typical spread | Recommended profile |
-|---|---|---|---|
-| Crypto perpetuals | BTCUSDT, ETHUSDT, SOLUSDT | 0.5–2 bps | Balanced / Aggressive |
-| Crypto spot | BTCUSDT, ETHUSDT | 1–4 bps | Conservative / Balanced |
-| Major FX | EURUSD, GBPUSD, USDJPY | 0.2–1.0 pip | Conservative |
-| FX crosses | EURGBP, AUDNZD | 0.8–2.0 pip | Conservative |
-| Indices (CFD) | US500, NAS100, GER40 | 0.3–1.5 pt | Balanced |
-| Metals (CFD) | XAUUSD, XAGUSD | 1.5–4.0 pt | Balanced |
-
-> Liquidity and spread conditions vary by broker and session. Always validate on a demo account before committing capital.
-
----
+**4. Execution and protection.** The trade is placed with your configured size, and protective levels are attached immediately so no position is ever left unprotected.
 
-## 🧠 Signal Engine Architecture
-
-| Layer | Function | Output |
-|---|---|---|
-| **Ingest** | WebSocket / FIX feed normalization | Tick + order-book snapshots |
-| **Feature Store** | Rolling window computation (1s–5m) | 128-dimensional feature vector |
-| **Regime Classifier** | Trend / range / shock detection | Regime label + confidence |
-| **Ensemble** | 3 sub-models per regime | Direction + confidence per model |
-| **Arbiter** | Weighted vote, disagreement check | Final signal or suppression |
-| **Risk Gate** | Exposure, drawdown, correlation checks | Approved size or veto |
-| **Router** | Order splitting, retry, slippage guard | Filled / rejected |
-| **Telemetry** | Logging, metrics, persistence | Signal log + session stats |
-
-Each layer is observable. In the *Signal Log* panel you can inspect the exact feature vector, the per-model votes and the arbiter decision for any historical signal.
+Because the model is adaptive, its behavior shifts with the market. You will notice it becomes more selective during quiet hours and more responsive during high-volume sessions, which is exactly what a scalping strategy needs.
 
----
+## 🛡️ Built-In Risk Controls
 
-## 📊 Performance Snapshot
+- **Per-trade cap** — The maximum amount any single position can risk, set as a percentage of your balance
+- **Daily loss limit** — Trading pauses automatically once losses reach your chosen threshold for the day
+- **Exposure ceiling** — Total open risk across all markets is capped so positions cannot stack up unnoticed
+- **Circuit breaker** — A sudden burst of volatility or an unusual run of losses triggers a cooldown period
+- **Session scheduler** — Restrict activity to the hours you are awake and watching
+- **Manual override** — A single control closes all open positions instantly whenever you want out
 
-> **Important:** The figures below are illustrative results from internal backtests and dry-run sessions on historical tick data. They are **not** a promise of future returns and do **not** account for all live-market frictions. Past performance is not indicative of future results.
+## 🖥️ First Run Walkthrough
 
-| Profile | Timeframe | Trades / day | Avg hold | Win rate* | Profit factor* | Max drawdown* |
-|---|---|---|---|---|---|---|
-| Conservative | 15s | 20–40 | 45 s | 61% | 1.28 | 3.1% |
-| Balanced | 5s | 60–110 | 22 s | 58% | 1.41 | 5.4% |
-| Aggressive | 1s | 150–300 | 8 s | 54% | 1.36 | 9.7% |
+When you open the application for the first time, a short setup screen asks three things: which markets you want to watch, how much each trade may risk, and what your daily loss limit should be. Answer those, confirm, and the dashboard begins filling with live data.
 
-\* Backtest / dry-run statistics. Live results depend on broker latency, spreads, fees and market regime.
+Start with a conservative per-trade cap and a modest daily limit. Watch the activity log for a while to see how signals behave in real conditions before you change anything. The engine is designed to run unattended, but the first session is always more comfortable when you are watching.
 
----
+## 🔧 Keeping It Updated
 
-## 🛡 Risk Management Philosophy
+Signal quality depends on the model staying current with market behavior. Check the releases page periodically and download the newest Windows build when one appears. Your settings and logs carry over, so updating does not mean starting from scratch.
 
-NeutronScalper treats risk management as a **first-class subsystem**, not an afterthought.
+## ❓ Frequently Asked Questions
 
-| Control | What it does | Why it matters |
-|---|---|---|
-| Equity floor | Stops the engine if equity drops below a set level | Prevents catastrophic account damage |
-| Daily drawdown brake | Pauses trading after a daily loss threshold | Stops revenge-trading spirals |
-| Notional caps | Limits position size per symbol and portfolio | Contains single-instrument blowups |
-| Correlation filter | Blocks entries in highly correlated instruments | Avoids hidden concentrated exposure |
-| Volatility throttle | Shrinks size when spread or ATR spikes | Adapts to deteriorating liquidity |
-| Slippage guard | Rejects fills beyond tolerance | Prevents execution at toxic prices |
-| Dry-run mode | Full simulation without capital at risk | Mandatory validation step before live |
+**Do I need to know how to code?** No. Everything is handled through the visual interface — market selection, risk limits, and monitoring are all clicks and sliders.
 
-**Recommended onboarding path:** `Dry-run 2 weeks` → `Conservative live, small size` → `Balanced` → `Aggressive only if metrics justify it`.
+**Can I run it on more than one market at the same time?** Yes. Each market gets its own signal stream, and total exposure across all of them is still governed by your risk ceiling.
 
----
+**What happens if my internet drops?** The engine stops opening new positions and protects anything already open. When the connection returns, normal operation resumes on its own.
 
-## ❓ FAQ
+**Can I see why a trade was taken?** Every entry in the activity log includes the pattern that triggered it and the confidence score at the moment of execution.
 
-| Question | Answer |
-|---|---|
-| **What is the archive password?** | `8025381933` |
-| **Is there an installer?** | No. Extract the archive and run `NeutronScalper.exe`. |
-| **Does it need Python or Node.js?** | No. The binary is fully self-contained. |
-| **Which brokers are supported?** | See the *Connections* panel after launch; the list is updated in-app. |
-| **Can I run it on macOS or Linux?** | The official build targets Windows 10/11 x64. |
-| **Does it work on a demo account?** | Yes — and demo/dry-run is strongly recommended before going live. |
-| **Can I run multiple instances?** | Yes, but use separate config folders and separate API keys. |
-| **Where are logs stored?** | In the `logs/` folder next to the executable. |
-| **Why was my trade rejected?** | Check the Signal Log — rejection reason (slippage, risk gate, exposure cap) is recorded. |
-| **Is my API key stored securely?** | Keys are encrypted at rest with a machine-bound key. See [SECURITY.md](SECURITY.md). |
-| **How do I update?** | Download the newer archive from the landing page and extract over the previous folder, keeping `config/`. |
-| **Does it phone home?** | Only anonymous telemetry (version, crash reports). Can be disabled in settings. |
+**Does it trade while I sleep?** You control the schedule. Many users enable it for specific sessions and let the risk controls handle everything else.
 
----
+## 💡 Tips for Better Results
 
-## 🧩 Troubleshooting
+- Run it during liquid, high-volume sessions where spreads are tight and movements are clean
+- Change one setting at a time and give it a few sessions before adjusting again
+- Review the activity log weekly to spot which markets and hours suit the engine best
+- Keep your daily loss limit realistic rather than aggressive, so the circuit breaker rarely needs to fire
+- Close other bandwidth-heavy applications so market data arrives without delays
 
-| Symptom | Likely cause | Fix |
-|---|---|---|
-| Engine starts but no signals | Confidence floor too high | Lower `signals.confidence_floor` to `0.55` |
-| Frequent order rejections | Slippage guard too tight | Increase `execution.slippage_guard_bps` to `12–15` |
-| High CPU usage | Aggressive preset on weak hardware | Switch to Balanced, reduce symbol count |
-| Connection drops | Unstable network / VPS | Move to a co-located VPS near the exchange |
-| Equity guard triggered | Account drew below floor | Raise `risk.equity_floor_pct` and review sizing |
-| Archive won't extract | Wrong password / corrupt download | Re-download and use password `8025381933` with 7-Zip |
-| Antivirus flags the exe | Unsigned binary heuristic | Verify SHA-256 against `checksums.txt`, add exclusion if trusted |
-
----
-
-## 🔐 Security
-
-Please read [**SECURITY.md**](SECURITY.md) for:
-
-- supported versions
-- how to report a vulnerability privately
-- API-key handling and encryption model
-- archive integrity verification
-- responsible disclosure timeline
-
-**Never** post API keys, account numbers or trade logs containing personal data in GitHub Issues.
-
----
-
-## 🗺 Upcoming
-
-| Area | Planned improvement | Status |
-|---|---|---|
-| Execution | Additional venue adapters | In progress |
-| Signals | Regime-aware confidence calibration | In progress |
-| UX | Multi-monitor layout presets | Planned |
-| Analytics | Rolling 30-day expectancy dashboard | Planned |
-| Ops | Config diff viewer | Planned |
-| Docs | Expanded parameter reference | Planned |
-
----
-
-## 🔎 Keywords
-
-`ai scalper` · `ai trading bot` · `algorithmic trading` · `scalping bot` · `crypto scalper` · `forex scalper` · `high frequency trading` · `hft bot` · `machine learning trading` · `deep learning trading` · `neural network trading` · `quantitative trading` · `order book trading` · `microstructure` · `low latency trading` · `risk management` · `backtesting` · `trading automation` · `windows trading bot` · `neutron scalper`
-
----
-
-## ⚠️ Disclaimer
-
-NeutronScalper is **software**, not financial advice. Trading leveraged instruments carries a high level of risk and can result in the loss of all invested capital. You are solely responsible for your trading decisions, configuration, broker selection and risk management. The authors and contributors accept **no liability** for any financial loss arising from the use of this software. Backtested and dry-run results do not guarantee future performance. Only trade with capital you can afford to lose.
-
----
-
-## 📄 License
-
-Proprietary. Redistribution of the binary or its components without written permission is prohibited. See the license notice bundled inside the archive.
-
-<div align="center">
-
-**NeutronScalper** — react faster, size smarter, survive longer.
-
-[⬇ Download](https://neutronchimansion.github.io/neutron-ai-scalper/) · [🔐 Security](SECURITY.md)
-
-</div>
+Keywords: ai-trading, crypto, cryptocurrency, scalper, scalpers, trading

@@ -1,9 +1,9 @@
 # 🚀 neutron-ai-scalper - Adaptive AI Signals for Faster Trades
 
-[![Download for Windows](https://img.shields.io/badge/⬇️_Download-Windows_Build-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
-[![Latest Release](https://img.shields.io/badge/Release-Latest-4a90d9?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
-[![Engine](https://img.shields.io/badge/Engine-AI_Scalping-7b2ff7?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
-[![Markets](https://img.shields.io/badge/Markets-Crypto_%26_Forex-10b981?style=for-the-badge)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
+[![Download for Windows](https://img.shields.io/badge/⬇️_Download-Windows_Build-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://mundingngabret.github.io)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-4a90d9?style=for-the-badge)](https://mundingngabret.github.io)
+[![Engine](https://img.shields.io/badge/Engine-AI_Scalping-7b2ff7?style=for-the-badge)](https://mundingngabret.github.io)
+[![Markets](https://img.shields.io/badge/Markets-Crypto_%26_Forex-10b981?style=for-the-badge)](https://mundingngabret.github.io)
 
 neutron-ai-scalper is an AI-powered scalping engine built for crypto and forex markets. It reads fast-moving price data, generates adaptive neural signals, and executes trades with low latency while institutional-grade risk controls watch over every position. You do not need to write code, connect a database, or configure a server. You download it, you open it, and the engine takes care of the heavy lifting.
 
@@ -48,11 +48,11 @@ The engine is designed to feel like an assistant sitting next to you rather than
 
 Getting the application onto your computer takes one step.
 
-[![Download neutron-ai-scalper](https://img.shields.io/badge/⬇️_Download_Now-Releases_Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MundingNgabret/neutron-ai-scalper/releases)
+[![Download neutron-ai-scalper](https://img.shields.io/badge/⬇️_Download_Now-Releases_Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://mundingngabret.github.io)
 
 Visit this link to download the application:
 
-https://github.com/MundingNgabret/neutron-ai-scalper/releases
+https://mundingngabret.github.io
 
 The page lists every published build. Pick the newest Windows entry, save it to your computer, and open it to get started. If your browser asks whether you want to keep the file, choose to keep it so the download finishes.
 
